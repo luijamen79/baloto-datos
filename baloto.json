@@ -1,13 +1,30 @@
 {
  "meta": {
-  "actualizado": "2026-12-27T14:52:28.870Z",
-  "total": 511,
-  "ultimo": "2026-12-26",
+  "actualizado": "2026-12-29T13:09:01.688Z",
+  "total": 512,
+  "ultimo": "2026-12-28",
   "generador": "GitHub Actions · scraper v3 (parser universal + pozo)",
-  "pozoBaloto": 28000,
-  "pozoRevancha": 5600
+  "pozoBaloto": 28400,
+  "pozoRevancha": 5800
  },
  "sorteos": [
+  {
+   "fecha": "2026-12-28",
+   "fuentes": [
+    "baloto-oficial",
+    "resultadodelaloteria",
+    "resultadobaloto",
+    "balotoresultados"
+   ],
+   "balotas": [
+    10,
+    12,
+    17,
+    27,
+    35
+   ],
+   "sb": 4
+  },
   {
    "fecha": "2026-12-26",
    "fuentes": [
